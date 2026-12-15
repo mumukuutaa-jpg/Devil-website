@@ -7,8 +7,6 @@
   <meta name="description" content="Get Devil Launcher for Minecraft on PC and Android. Find the right version for your device and join the Devil Launcher community.">
   <title>Devil Launcher — Minecraft on PC &amp; Android</title>
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
-  <link rel="preload" as="image" href="assets/images/nether.webp">
-  <link rel="preload" as="image" href="assets/images/nether-player.webp">
   <link rel="stylesheet" href="styles.css">
   <script defer src="config.js"></script>
   <script defer src="script.js"></script>
@@ -72,133 +70,9 @@
   </header>
   <div class="menu-backdrop" aria-hidden="true"></div>
 
-  <main>
-    <section id="home" class="hero" aria-label="Devil Launcher for Minecraft" data-world="nether" tabindex="-1">
-      <!-- Each illustration has two separate depth planes to create motion parallax. -->
-      <div class="stage" aria-hidden="true">
-        <div class="artwork">
-          <div class="world current" data-scene="nether">
-            <img class="scene-back" src="assets/images/nether.webp" alt="" fetchpriority="high">
-            <div class="scene-front">
-              <img src="assets/images/nether-player.webp" alt="" fetchpriority="high">
-              <div class="eyes"></div>
-            </div>
-            <div class="stones"></div>
-          </div>
-          <div class="world" data-scene="end">
-            <img class="scene-back" src="assets/images/end.webp" alt="" fetchpriority="low">
-            <div class="scene-front">
-              <img src="assets/images/end-player.webp" alt="" fetchpriority="low">
-              <div class="eyes"></div>
-            </div>
-          </div>
-          <div class="world" data-scene="overworld">
-            <img class="scene-back" src="assets/images/overworld.webp" alt="" fetchpriority="low">
-            <div class="scene-front">
-              <img src="assets/images/overworld-player.webp" alt="" fetchpriority="low">
-              <div class="eyes"></div>
-            </div>
-          </div>
-        </div>
-        <div class="world-shade"></div>
-        <canvas id="embers"></canvas>
-      </div>
+  <main class="page">
 
-      <div class="wrap hero-layout">
-        <div class="hero-copy">
-          <p class="eyebrow enter"><span class="slashes" aria-hidden="true"></span>Made for Minecraft</p>
-          <h1 class="enter">
-            <span class="sr-only">Devil Launcher</span>
-            <svg class="hero-title" aria-hidden="true" focusable="false" viewBox="0 0 639.8 230" width="1280" height="460">
-              <defs>
-                <linearGradient id="devil-finish" x1="0" y1="0" x2=".025" y2="1"><stop offset=".05" stop-color="#ffffff"/><stop offset=".66" stop-color="#F9F9F9"/><stop offset="1" stop-color="#e9e7e8"/></linearGradient>
-                <linearGradient id="launcher-finish" x1="0" y1="0" x2=".02" y2="1"><stop stop-color="#ff3437"/><stop offset=".6" stop-color="#ff1222"/><stop offset="1" stop-color="#e70a19"/></linearGradient>
-                <pattern id="grain" patternUnits="userSpaceOnUse" width="253" height="218"><image href="assets/images/patina.webp" width="253" height="218"/></pattern>
-                <g id="devil" fill-rule="evenodd">
-                  <path transform="translate(0)" d="M0 0H58L75 17V83L58 100H0Z M27 21V79H43L48 74V26L43 21Z"/>
-                  <path transform="translate(80)" d="M0 0H65V21H27V39H60V60H27V79H65V100H0Z"/>
-                  <path transform="translate(150)" d="M0 0H28L40.5 68L53 0H81L58 100H23Z"/>
-                  <path transform="translate(236)" d="M0 0H27V100H0Z"/>
-                  <path transform="translate(268)" d="M0 0H27V78H62V100H0Z"/>
-                </g>
-                <g id="launcher" fill-rule="evenodd">
-                  <path transform="translate(0)" d="M0 0H27V78H62V100H0Z"/>
-                  <path transform="translate(67)" d="M0 100L23 0H57L80 100H52L49 83H30L27 100Z M33 64H46L39.5 27Z"/>
-                  <path transform="translate(152)" d="M0 0H27V74L32 79H43L48 74V0H75V84L59 100H16L0 84Z"/>
-                  <path transform="translate(232)" d="M0 0H25L51 51V0H76V100H51L25 49V100H0Z"/>
-                  <path transform="translate(313)" d="M16 0H58L74 16V39H47V25L43 21H31L27 25V75L31 79H43L47 75V61H74V84L58 100H16L0 84V16Z"/>
-                  <path transform="translate(392)" d="M0 0H27V39H49V0H76V100H49V61H27V100H0Z"/>
-                  <path transform="translate(473)" d="M0 0H65V21H27V39H60V60H27V79H65V100H0Z"/>
-                  <path transform="translate(543)" d="M0 0H60L75 15V51L63 63L79 100H50L36 67H27V100H0Z M27 21V46H44L48 42V25L44 21Z"/>
-                </g>
-              </defs>
-              <g class="top-word">
-                <g transform="translate(19.2,1) skewX(-9) scale(1.22,1.15)">
-                  <use href="#devil" y="3" fill="#77787c"/>
-                  <use href="#devil" y="2" fill="#77787c"/>
-                  <use href="#devil" y="1" fill="#77787c"/>
-                  <use href="#devil" fill="url(#devil-finish)"/>
-                  <use href="#devil" style="mix-blend-mode:multiply" fill="url(#grain)"/>
-                </g>
-              </g>
-              <g transform="translate(16.8,126) skewX(-9) scale(1,1)">
-                <use href="#launcher" y="3" fill="#84000d"/>
-                <use href="#launcher" y="2" fill="#84000d"/>
-                <use href="#launcher" y="1" fill="#84000d"/>
-                <use href="#launcher" fill="url(#launcher-finish)"/>
-                <use href="#launcher" style="mix-blend-mode:multiply" fill="url(#grain)"/>
-              </g>
-            </svg>
-          </h1>
-          <p class="tagline enter">Play Minecraft your way on PC and Android.</p>
-          <div class="hero-actions enter">
-            <a class="button button-red" href="#downloads">
-              <svg class="icon line" aria-hidden="true"><use href="#download"/></svg>
-              Download Now
-            </a>
-            <a class="button button-glass" data-social="discord" href="https://discord.gg/D3rVTKhvX" target="_blank" rel="noopener noreferrer">
-              <svg class="icon" aria-hidden="true"><use href="#discord"/></svg>
-              Join Discord
-            </a>
-          </div>
-          <div class="versions enter" aria-label="Launcher versions">
-            <a data-build="pc" href="https://discord.gg/D3rVTKhvX" target="_blank" rel="noopener noreferrer" title="Get PC v1.1.1 on Discord">
-              <svg class="icon" aria-hidden="true"><use href="#pc"/></svg>
-              PC <span>v<span data-version="pc">1.1.1</span></span>
-            </a>
-            <span class="divider"></span>
-            <a data-build="android" href="https://discord.gg/D3rVTKhvX" target="_blank" rel="noopener noreferrer" title="Get Android v1.0.1 on Discord">
-              <svg class="icon" aria-hidden="true"><use href="#android"/></svg>
-              Android <span>v<span data-version="android">1.0.1</span></span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div class="wrap hero-bar">
-        <a class="explore" href="#downloads"><span class="mouse" aria-hidden="true"></span>Scroll to explore</a>
-        <div class="world-controls" role="group" aria-label="Change Minecraft scenery">
-          <div class="progress">
-            <span class="scene-count" aria-hidden="true">01</span>
-            <div class="scene-track">
-              <button type="button" aria-label="The Nether" title="The Nether" aria-pressed="true"></button>
-              <button type="button" aria-label="The End" title="The End" aria-pressed="false"></button>
-              <button type="button" aria-label="Overworld" title="Overworld" aria-pressed="false"></button>
-            </div>
-            <span aria-hidden="true">03</span>
-          </div>
-          <button type="button" class="circle prev-world" aria-label="Previous world" title="Previous world">
-            <svg class="icon line" aria-hidden="true"><use href="#arrow"/></svg>
-          </button>
-          <button type="button" class="circle next-world" aria-label="Next world" title="Next world">
-            <svg class="icon line" aria-hidden="true"><use href="#arrow"/></svg>
-          </button>
-          <span class="sr-only" id="world-status" role="status">The Nether, scene 1 of 3</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="downloads" class="downloads content-section" aria-labelledby="downloads-title">
+    <section id="downloads" class="downloads content-section first" aria-labelledby="downloads-title">
       <div class="wrap">
         <div class="section-heading reveal">
           <p class="eyebrow"><span class="slashes" aria-hidden="true"></span>Downloads</p>
