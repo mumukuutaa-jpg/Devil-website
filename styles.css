@@ -199,3 +199,13 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;background:#040304}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* v2: hero removed. Page opens on the downloads section. */
+.page{padding-top:76px}
+.content-section.first{padding-top:110px}
+.content-section.first .section-heading{margin-bottom:48px}
+.builds{max-width:980px}
+.build-art{aspect-ratio:1190/588;object-fit:cover}
+.site-header{background:rgba(6,5,7,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line)}
+.content-section{border-top:1px solid rgba(255,255,255,.05)}
+.community-landscape{position:absolute;inset:0;z-index:-1;opacity:.22;filter:grayscale(.4) contrast(1.1)}
