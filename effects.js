@@ -67,6 +67,9 @@
     } else if (effect === 'on') {
       [330, 494, 660].forEach((note, i) => tone(note, note, .25, .19, i * .058, 'triangle'));
       air(680, 1700, .26, .19);
+    } else if (effect === 'download') {
+      [392, 523, 659, 784].forEach((note, i) => tone(note, note * 1.005, .32, .16, i * .07, 'triangle'));
+      air(400, 2400, .45, .22, .02);
     } else if (effect === 'tap') {
       air(1250, 340, .11, .31);
       tone(390, 135, .13, .26, 0, 'triangle');
@@ -107,7 +110,8 @@
       lastHover = now;
       play('hover');
     });
-    if (!el.closest('.world-controls')) el.addEventListener('click', () => play('tap'));
+    if (el.matches('[data-build]')) el.addEventListener('click', () => play('download'));
+    else if (!el.closest('.world-controls')) el.addEventListener('click', () => play('tap'));
   });
 
   // Scene changes are entirely manual: no timed changes while the player reads.
