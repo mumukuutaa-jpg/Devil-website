@@ -4,12 +4,11 @@ window.DEVIL = {
   youtube: 'https://www.youtube.com/@OfficialDevilclient',
   instagram: 'https://www.instagram.com/devillauncher?cnvx=MXUyYXlhMGsybm0yMQ==',
 
-  // Paste each platform's OWN download link between the quotes below.
-  // PC and Android are separate on purpose: the PC install button uses only
-  // the PC link, and the Android install button uses only the Android link.
+  // Add each platform's own direct link below (MediaFire or any HTTPS host).
+  // Each install button uses only its own platform's URL.
   // Example PC:      downloadUrl: 'https://www.mediafire.com/file/.../DevilLauncher-PC.zip/file'
   // Example Android: downloadUrl: 'https://www.mediafire.com/file/.../DevilLauncher-Android.apk/file'
-  // Leave a downloadUrl empty only if you want that platform to fall back to Discord.
+  // Leave a URL empty to send only that platform to Discord.
   releases: {
     pc:      { version: '1.1.3', downloadUrl: 'https://github.com/hydraispro7-bit/devil-releases/releases/download/v1.1.3/DEVIL.LAUNCHER.PRO.Setup.1.1.3.exe' },
     android: { version: '1.0.3', downloadUrl: 'https://www.mediafire.com/file/2t5pw1fc3lmow4g/DEVIL-LAUNCHER-1.0.3.apk/file' }
