@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" fill="none">
+  <defs>
+    <linearGradient id="phone" x1="270" y1="50" x2="458" y2="363" gradientUnits="userSpaceOnUse"><stop stop-color="#73767e"/><stop offset=".16" stop-color="#34363d"/><stop offset="1" stop-color="#15171c"/></linearGradient>
+    <linearGradient id="screen" x1="304" y1="75" x2="422" y2="337" gradientUnits="userSpaceOnUse"><stop stop-color="#151a23"/><stop offset="1" stop-color="#090b10"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 123 -123 0 365 268)" gradientUnits="userSpaceOnUse"><stop stop-color="#d9243c" stop-opacity=".24"/><stop offset="1" stop-color="#d9243c" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0v34" stroke="#c6c8d0" stroke-opacity=".12" stroke-width="1"/></pattern>
+    <filter id="shadow" x="184" y="28" width="365" height="381" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <ellipse cx="366" cy="354" rx="139" ry="23" fill="#000" opacity=".45" filter="url(#shadow)"/>
+  <path d="M89 339h542" stroke="#d6d7dc" stroke-opacity=".12"/>
+  <path d="M138 366h445" stroke="#d6d7dc" stroke-opacity=".07"/>
+  <g transform="rotate(6 360 210)">
+    <rect x="284" y="45" width="152" height="317" rx="25" fill="url(#phone)" stroke="#93959e" stroke-opacity=".54"/>
+    <rect x="292" y="53" width="136" height="301" rx="19" fill="url(#screen)" stroke="#08090c" stroke-width="2"/>
+    <path d="M292 53h136v301H292z" fill="url(#glow)"/>
+    <rect x="340" y="60" width="40" height="4" rx="2" fill="#737680"/>
+    <circle cx="388" cy="62" r="2" fill="#3d4149"/>
+    <text x="306" y="83" fill="#8c9099" font-family="Arial,sans-serif" font-size="6" font-weight="700" letter-spacing="1">DEVIL / LAUNCHER</text>
+    <circle cx="410" cy="80" r="2" fill="#e73a4c"/>
+    <path d="M302 93h116" stroke="#fff" stroke-opacity=".1"/>
+    <rect x="324" y="119" width="72" height="72" rx="15" fill="#24171d" stroke="#b82a3c" stroke-opacity=".7"/>
+    <path d="M335 130h50v50h-50z" stroke="#f34b5e" stroke-opacity=".27"/>
+    <text x="360" y="166" text-anchor="middle" fill="#f4f3f4" font-family="Arial,sans-serif" font-size="37" font-weight="800" letter-spacing="-3">D</text>
+    <text x="360" y="215" text-anchor="middle" fill="#a2a5ad" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1.8">ANDROID RELEASE</text>
+    <text x="360" y="245" text-anchor="middle" fill="#f3f3f5" font-family="Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="-.6">MOBILE BUILD</text>
+    <rect x="318" y="261" width="84" height="4" rx="2" fill="#fff" opacity=".13"/>
+    <rect x="318" y="261" width="41" height="4" rx="2" fill="#e73a4c"/>
+    <rect x="312" y="279" width="96" height="26" rx="5" fill="#d9253b"/>
+    <path d="M342 292h36m-6-6 6 6-6 6" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="318" y="316" width="84" height="3" rx="1.5" fill="#fff" opacity=".14"/>
+    <rect x="329" y="326" width="62" height="3" rx="1.5" fill="#fff" opacity=".09"/>
+    <rect x="436" y="116" width="3" height="31" rx="1.5" fill="#b54752"/>
+    <rect x="436" y="158" width="3" height="15" rx="1.5" fill="#45474f"/>
+  </g>
+  <path d="m176 253 24-14 24 14v28l-24 14-24-14z" fill="#191b20" stroke="#858791" stroke-opacity=".5"/>
+  <path d="m176 253 24 14 24-14-24-14z" fill="#484b53" stroke="#a7a9b0" stroke-opacity=".5"/>
+  <path d="M200 267v28l24-14v-28z" fill="#292b32" stroke="#858791" stroke-opacity=".46"/>
+  <path d="m494 111 18-10 18 10v21l-18 10-18-10z" fill="#25272e" stroke="#8a8d96" stroke-opacity=".46"/>
+  <path d="m494 111 18 11 18-11-18-10z" fill="#4a4d55" stroke="#a9abb2" stroke-opacity=".52"/>
+  <path d="M512 122v20l18-10v-21z" fill="#342027" stroke="#8d414c" stroke-opacity=".7"/>
+  <path d="M521 128h4" stroke="#f04455" stroke-width="2" stroke-linecap="round"/>
+  <path d="m523 292 13-8 13 8v15l-13 8-13-8z" fill="#1d1f25" stroke="#777a83" stroke-opacity=".45"/>
+  <path d="m523 292 13 8 13-8-13-8z" fill="#3e4149" stroke="#a0a2aa" stroke-opacity=".4"/>
+  <path d="M536 300v15l13-8v-15z" fill="#292b32" stroke="#777a83" stroke-opacity=".45"/>
+  <circle cx="251" cy="316" r="2" fill="#ed3448"/><circle cx="470" cy="320" r="2" fill="#ed3448"/>
+</svg>

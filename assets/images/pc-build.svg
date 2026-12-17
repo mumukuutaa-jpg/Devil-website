@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" fill="none">
+  <defs>
+    <linearGradient id="frame" x1="180" y1="56" x2="537" y2="314" gradientUnits="userSpaceOnUse"><stop stop-color="#62656d"/><stop offset=".22" stop-color="#292c33"/><stop offset="1" stop-color="#17191e"/></linearGradient>
+    <linearGradient id="screen" x1="230" y1="84" x2="510" y2="288" gradientUnits="userSpaceOnUse"><stop stop-color="#141a23"/><stop offset="1" stop-color="#090b10"/></linearGradient>
+    <linearGradient id="stand" x1="350" y1="292" x2="390" y2="352" gradientUnits="userSpaceOnUse"><stop stop-color="#6c6e76"/><stop offset=".45" stop-color="#32343a"/><stop offset="1" stop-color="#1b1d22"/></linearGradient>
+    <radialGradient id="red-glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 124 -255 0 456 278)" gradientUnits="userSpaceOnUse"><stop stop-color="#e62b42" stop-opacity=".25"/><stop offset="1" stop-color="#e62b42" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0v34" stroke="#c6c8d0" stroke-opacity=".13" stroke-width="1"/></pattern>
+    <filter id="shadow" x="105" y="34" width="512" height="365" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <ellipse cx="366" cy="350" rx="205" ry="30" fill="#000" opacity=".42" filter="url(#shadow)"/>
+  <path d="M73 339h574" stroke="#d6d7dc" stroke-opacity=".12"/>
+  <path d="M112 367h493" stroke="#d6d7dc" stroke-opacity=".07"/>
+  <path d="M180 79h362v224H180z" fill="url(#frame)" stroke="#858790" stroke-opacity=".5"/>
+  <path d="M191 90h340v199H191z" fill="url(#screen)" stroke="#090a0d" stroke-width="2"/>
+  <path d="M191 90h340v32H191z" fill="#171b22"/>
+  <path d="M191 122h340" stroke="#fff" stroke-opacity=".1"/>
+  <rect x="205" y="101" width="12" height="12" rx="3" fill="#e62b42"/>
+  <path d="M209 110h4v-6h-4z" fill="#fff" opacity=".95"/>
+  <text x="225" y="110" fill="#c6c8ce" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1.5">DEVIL / LAUNCHER</text>
+  <circle cx="505" cy="106" r="2" fill="#f04455"/><path d="M488 106h9" stroke="#666a74" stroke-width="2" stroke-linecap="round"/>
+  <path d="M191 123h59v166h-59z" fill="#101319"/>
+  <path d="M249 123v166" stroke="#fff" stroke-opacity=".08"/>
+  <rect x="205" y="140" width="29" height="3" rx="1.5" fill="#e73a4c"/>
+  <rect x="205" y="155" width="34" height="3" rx="1.5" fill="#737782" opacity=".55"/>
+  <rect x="205" y="169" width="24" height="3" rx="1.5" fill="#737782" opacity=".4"/>
+  <rect x="205" y="183" width="31" height="3" rx="1.5" fill="#737782" opacity=".4"/>
+  <path d="M250 123h281v166H250z" fill="url(#red-glow)"/>
+  <text x="276" y="157" fill="#90949e" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="2">PC RELEASE</text>
+  <text x="274" y="197" fill="#f5f5f6" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="-1.5">DEVIL</text>
+  <text x="275" y="213" fill="#f04455" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">LAUNCHER</text>
+  <rect x="275" y="229" width="134" height="3" rx="1.5" fill="#fff" opacity=".18"/>
+  <rect x="275" y="229" width="57" height="3" rx="1.5" fill="#e73a4c"/>
+  <rect x="275" y="246" width="55" height="20" rx="3" fill="#d9253b"/>
+  <path d="M284 256h15m-5-5 5 5-5 5" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="338" y="246" width="62" height="20" rx="3" fill="#1e222a" stroke="#fff" stroke-opacity=".14"/>
+  <rect x="409" y="247" width="82" height="4" rx="2" fill="#fff" opacity=".15"/>
+  <rect x="409" y="257" width="61" height="4" rx="2" fill="#fff" opacity=".1"/>
+  <path d="M342 303h37v38h-37z" fill="url(#stand)"/>
+  <path d="M325 340h71l17 12H308z" fill="url(#stand)" stroke="#858790" stroke-opacity=".32"/>
+  <path d="M302 353h119l-10 10H312z" fill="#24262c" stroke="#8b8d95" stroke-opacity=".35"/>
+  <path d="m135 253 26-15 26 15v30l-26 15-26-15z" fill="#17191e" stroke="#737680" stroke-opacity=".55"/>
+  <path d="m135 253 26 15 26-15-26-15z" fill="#3b3e46" stroke="#9da0a8" stroke-opacity=".45"/>
+  <path d="M161 268v30l26-15v-30z" fill="#25272e" stroke="#737680" stroke-opacity=".5"/>
+  <path d="m575 119 18-11 18 11v21l-18 11-18-11z" fill="#24262d" stroke="#8b8e97" stroke-opacity=".5"/>
+  <path d="m575 119 18 11 18-11-18-11z" fill="#484b54" stroke="#a7a9b0" stroke-opacity=".55"/>
+  <path d="M593 130v21l18-11v-21z" fill="#30242a" stroke="#8b4751" stroke-opacity=".7"/>
+  <path d="M602 136h4" stroke="#f04455" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="157" cy="326" r="2" fill="#ed3448"/><circle cx="570" cy="305" r="2" fill="#ed3448"/>
+</svg>
