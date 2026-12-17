@@ -11,7 +11,7 @@ window.DEVIL = {
   // Example Android: downloadUrl: 'https://www.mediafire.com/file/.../DevilLauncher-Android.apk/file'
   // Leave a downloadUrl empty only if you want that platform to fall back to Discord.
   releases: {
-    pc:      { version: '1.1.2', downloadUrl: 'https://github.com/hydraispro7-bit/devil-releases/releases/download/v1.1.2/DEVIL.LAUNCHER.PRO.Setup.1.1.2.exe' },
+    pc:      { version: '1.1.3', downloadUrl: 'https://github.com/hydraispro7-bit/devil-releases/releases/download/v1.1.3/DEVIL.LAUNCHER.PRO.Setup.1.1.3.exe' },
     android: { version: '1.0.3', downloadUrl: 'https://www.mediafire.com/file/2t5pw1fc3lmow4g/DEVIL-LAUNCHER-1.0.3.apk/file' }
   }
 };
