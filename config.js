@@ -11,6 +11,6 @@ window.DEVIL = {
   // Leave a URL empty to send only that platform to Discord.
   releases: {
     pc:      { version: '1.1.3', downloadUrl: 'https://github.com/hydraispro7-bit/devil-releases/releases/download/v1.1.3/DEVIL.LAUNCHER.PRO.Setup.1.1.3.exe' },
-    android: { version: '1.0.3', downloadUrl: 'https://www.mediafire.com/file/2t5pw1fc3lmow4g/DEVIL-LAUNCHER-1.0.3.apk/file' }
+    android: { version: '1.0.4', downloadUrl: 'https://github.com/mumukuutaa-jpg/DEVIL_LAUNCHER/releases/download/v1.0.4/DEVIL-LAUNCHER-1.0.4.apk' }
   }
 };
